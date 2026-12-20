@@ -1,128 +1,56 @@
-<!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:8a2be2&height=200&section=header&text=Muddasar%20Ali%20Ghafoor&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20Lahore%2C%20Pakistan&descSize=18&descAlignY=58" alt="Muddasar Ali Ghafoor, full-stack developer in Lahore, Pakistan" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:7c3aed&height=210&section=header&text=Muddasar%20Ali%20Ghafoor&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20Web%20%C2%B7%20Mobile%20%C2%B7%20Desktop&descSize=17&descAlignY=58&animation=fadeIn" alt="Muddasar Ali Ghafoor, Full-Stack Developer" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://muddasar-ali.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=520&lines=I+build+websites+and+web+apps;I+build+mobile+apps+with+React+Native;I+build+desktop+apps+with+Tauri;Open+to+freelance+work+%F0%9F%9A%80" alt="I build websites, web apps, mobile apps and desktop apps">
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=560&lines=Building+fast%2C+accessible+web+applications;Cross-platform+mobile+apps+with+React+Native;Lightweight+desktop+apps+with+Tauri+and+Rust;Available+for+freelance+and+full-time+roles" alt="Building fast, accessible web, mobile and desktop applications">
 </p>
 
 <p align="center">
-  <a href="https://muddasar-ali.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://codeplay-steel.vercel.app"><img src="https://img.shields.io/badge/Case_studies-8a2be2?style=for-the-badge&logo=vercel&logoColor=white" alt="CodePlay case studies"></a>
-  <a href="https://www.fiverr.com/s/zAzVmBe"><img src="https://img.shields.io/badge/Hire_me_on_Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Hire me on Fiverr"></a>
-  <br>
-  <a href="https://www.linkedin.com/in/muddasar-ali-ghafoor"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.instagram.com/muddasaralighafoor"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://www.facebook.com/profile.php?id=61574487827038"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+  <a href="https://muddasar-ali.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1e3a8a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://codeplay-steel.vercel.app"><img src="https://img.shields.io/badge/Case%20Studies-7c3aed?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Case Studies"></a>
+  <a href="https://www.fiverr.com/s/zAzVmBe"><img src="https://img.shields.io/badge/Hire%20on%20Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Hire on Fiverr"></a>
+  <a href="https://www.linkedin.com/in/muddasar-ali-ghafoor"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDEgMSAwLTQuMTI1IDIuMDYyIDIuMDYyIDAgMCAxIDAgNC4xMjV6TTcuMTE5IDIwLjQ1MkgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:muddasaralighafoor@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
+<br>
+
+## <img src="https://api.iconify.design/lucide/user-round.svg?color=%232563eb&width=22&height=22" alt="" width="22"> About
+
+I'm a full-stack developer based in Lahore, Pakistan, building production-ready web, mobile and desktop applications. I focus on clean architecture, accessible interfaces and fast load times, and I take products from first design to deployment.
+
+<p align="center"><a href="https://codeplay-steel.vercel.app"><b>View all case studies on CodePlay</b></a></p>
+
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%232563eb&width=22&height=22" alt="" width="22"> Tech Stack
+
+| Area | Technologies |
+| :-- | :-- |
+| **Web** | <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,nodejs,threejs,vite" height="40" alt="HTML, CSS, React, Next.js, Tailwind CSS, Node.js, Three.js, Vite"> |
+| **Mobile & Desktop** | <img src="https://skillicons.dev/icons?i=react,androidstudio,tauri,rust" height="40" alt="React Native, Android, Tauri, Rust"> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,prisma" height="40" alt="PostgreSQL, MySQL, SQLite, Prisma"> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,python,java,c,cpp" height="40" alt="TypeScript, JavaScript, Python, Java, C, C++"> |
+| **Tools** |  |
+
+
+## <img src="https://api.iconify.design/lucide/activity.svg?color=%232563eb&width=22&height=22" alt="" width="22"> GitHub Activity
+
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%97%8F%20Open%20to%20work-22c55e?style=flat-square" alt="Open to work">
-  <img src="https://komarev.com/ghpvc/?username=MuddasarGhafoor&style=flat-square&color=2563eb&label=Profile+views" alt="Profile views">
+  <img src="https://streak-stats.demolab.com?user=MuddasarGhafoor&theme=transparent&hide_border=true&ring=2563EB&fire=7C3AED&currStreakLabel=2563EB" alt="GitHub contribution streak">
 </p>
 
----
+## <img src="https://api.iconify.design/lucide/handshake.svg?color=%232563eb&width=22&height=22" alt="" width="22"> Let's Work Together
 
-## 👨‍💻 About me
+I'm open to freelance projects and full-time opportunities in web, mobile and desktop development.
 
-> *"I don't just write code. I create experiences that leave a mark."*
-
-- 🎓 **BS Software Engineering** at COMSATS University Islamabad, Lahore Campus
-- 💼 **Freelance full-stack developer** on Fiverr: websites, web apps, mobile apps, desktop apps and API integrations
-- 🏢 Previously **Web Developer Intern** at Villaex Technologies (NexaVoxa AI) and **Associate Web Developer** at inFluCard (fintech)
-- 🎯 I care about clean code, accessibility, and pages that load fast on every screen
-
-## 🛠️ Tech stack
-
-<table align="center">
-  <tr>
-    <td align="center" width="170"><b>🌐 Web</b></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,nodejs,threejs,vite" alt="HTML, CSS, React, Next.js, Tailwind CSS, Node.js, Three.js, Vite"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>📱 Mobile & desktop</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,androidstudio,tauri,rust" alt="React Native, Android, Tauri, Rust"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>🗄️ Databases</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,prisma" alt="PostgreSQL, MySQL, SQLite, Prisma"> &nbsp;+ SQL Server</td>
-  </tr>
-  <tr>
-    <td align="center"><b>💻 Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=js,ts,python,java,c,cpp" alt="JavaScript, TypeScript, Python, Java, C, C++"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>🧰 Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,npm,pnpm,docker,vercel,figma" alt="Git, GitHub, VS Code, npm, pnpm, Docker, Vercel, Figma"></td>
-  </tr>
-</table>
-
-## 🚀 Featured projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/MuddasarGhafoor/DSA-Visuals">DSA Visuals</a></h3>
-      Learn data structures and algorithms by watching them run: 111 topics, each with a guide and a step-by-step simulator.<br><br>
-      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"><br>
-      <a href="https://dsa-visuals-ten.vercel.app"><b>Live demo →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌊 <a href="https://github.com/MuddasarGhafoor/FDTMS">FDTMS</a></h3>
-      Flood relief platform with victim, provider, staff and admin portals, stock tracking and CSV/PDF reports.<br><br>
-      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" alt="Next.js"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"><br>
-      <a href="https://fdtms.vercel.app"><b>Live demo →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏆 <a href="https://github.com/MuddasarGhafoor/Compete">Compete</a></h3>
-      Habit tracker where friends compete on a weekly leaderboard and in shared challenges.<br><br>
-      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" alt="Next.js"> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma" alt="Prisma"> <img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=postgresql&logoColor=black" alt="Neon"><br>
-      <i>In development</i>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎓 <a href="https://github.com/MuddasarGhafoor/CUI-Grades">CUI-Grades</a></h3>
-      Internal marks, GPA and CGPA calculators for COMSATS students, with a target grade planner.<br><br>
-      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"><br>
-      <a href="https://cui-grades.vercel.app"><b>Live demo →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏛️ <a href="https://github.com/MuddasarGhafoor/PYDP">PYDP</a></h3>
-      Youth policy platform: discover opportunities, learn, and draft and revise policy briefs.<br><br>
-      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" alt="Next.js"> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"><br>
-      <a href="https://pydp.vercel.app"><b>Live demo →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🗂️ <a href="https://github.com/MuddasarGhafoor/CodePlay">CodePlay</a></h3>
-      Case studies of all my major projects, with search, filters and screenshots.<br><br>
-      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" alt="Next.js"> <img src="https://img.shields.io/badge/React_19-149ECA?style=flat-square&logo=react&logoColor=white" alt="React 19"><br>
-      <a href="https://codeplay-steel.vercel.app"><b>Live demo →</b></a>
-    </td>
-  </tr>
-</table>
-
-<p align="center">➡️ See every project with screenshots on <b><a href="https://codeplay-steel.vercel.app">CodePlay</a></b></p>
-
-## 📈 GitHub activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=MuddasarGhafoor&theme=transparent&hide_border=true&ring=2563EB&fire=8A2BE2&currStreakLabel=2563EB" alt="Contribution streak">
-</p>
-
-## 🤝 Let's work together
-
-<p align="center">
-  Need a website, web app, mobile app or desktop app?<br>
-  <a href="https://www.fiverr.com/s/zAzVmBe"><b>Hire me on Fiverr</b></a> · <a href="mailto:muddasaralighafoor@gmail.com"><b>Email me</b></a> · <a href="https://www.linkedin.com/in/muddasar-ali-ghafoor"><b>Message me on LinkedIn</b></a>
+<p>
+  <a href="https://www.fiverr.com/s/zAzVmBe"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=flat-square&logo=fiverr&logoColor=white" alt="Fiverr"></a>
+  <a href="https://www.linkedin.com/in/muddasar-ali-ghafoor"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDEgMSAwLTQuMTI1IDIuMDYyIDIuMDYyIDAgMCAxIDAgNC4xMjV6TTcuMTE5IDIwLjQ1MkgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/muddasaralighafoor"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.facebook.com/profile.php?id=61574487827038"><img src="https://img.shields.io/badge/Facebook-0866FF?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
+  <a href="mailto:muddasaralighafoor@gmail.com"><img src="https://img.shields.io/badge/muddasaralighafoor%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8a2be2,100:2563eb&height=110&section=footer" alt="" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:2563eb,100:1e3a8a&height=110&section=footer" alt="" width="100%">
 </p>
